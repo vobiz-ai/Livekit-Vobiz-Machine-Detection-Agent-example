@@ -137,5 +137,3 @@ Call a phone you'll answer and say "Hello?": the agent introduces itself and ask
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)

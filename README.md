@@ -39,8 +39,8 @@ No tunnel or public URL is needed: the worker connects out to LiveKit.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Livekit-Vobiz-Machine-Detection-Agent-example.git
-cd Livekit-Vobiz-Machine-Detection-Agent-example
+git clone https://github.com/vobiz-ai/vobiz-livekit-machine-detection.git
+cd vobiz-livekit-machine-detection
 ```
 
 ### 2. Install the dependencies
@@ -124,13 +124,13 @@ Call a phone you'll answer and say "Hello?": the agent introduces itself and ask
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/livekit-vobiz-machine-detection-agent-example)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
 - [Answering machine detection on Vobiz calls](https://www.vobiz.ai/docs/call/machine-detection): Vobiz's own answering machine detection on the Call API.
-- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/Livekit-Vobiz-All-feature-Example): AMD plus triage, handoffs and transfers in one agent.
-- [LiveKit outbound voice agent over Vobiz SIP](https://github.com/vobiz-ai/LiveKit-Vobiz-Outbound): start with a plain outbound agent.
+- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/vobiz-livekit-all-features): AMD plus triage, handoffs and transfers in one agent.
+- [LiveKit outbound voice agent over Vobiz SIP](https://github.com/vobiz-ai/vobiz-livekit-outbound): start with a plain outbound agent.
 - [LiveKit and Vobiz: real-time AI calls on SIP](https://www.vobiz.ai/docs/integrations/livekit): set up the Vobiz and LiveKit trunks.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Livekit-Vobiz-Machine-Detection-Agent-example/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-livekit-machine-detection/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
